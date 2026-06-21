@@ -2,8 +2,8 @@ spring:
   mail:
     host: smtp.gmail.com
     port: 587
-    username:
-    password:
+    username: giovanna.mafra1@gmail.com
+    password: ddeq bhsm quwg avzr
     protocol: smtp
     properties:
       mail:
@@ -24,7 +24,7 @@ spring:
 
 envio:
   email:
-    remetente:
+    remetente: 'giovanna.mafra1@gmail.com'
     nomeRemetente: 'Giovanna'
 
 server:
