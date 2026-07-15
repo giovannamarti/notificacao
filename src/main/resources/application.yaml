@@ -3,7 +3,7 @@ spring:
     host: smtp.gmail.com
     port: 587
     username: giovanna.mafra1@gmail.com
-    password: ddeq bhsm quwg avzr
+    password: 
     protocol: smtp
     properties:
       mail:
